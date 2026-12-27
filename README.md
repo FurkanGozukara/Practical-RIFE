@@ -1,3 +1,73 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Practical-RIFE: AI Frame Interpolation to Raise Video FPS
+
+**RIFE creates the missing frames between two real ones, so a video plays smoother. This fork is the version that SECourses video apps install for their FPS option.**
+
+<a href="https://www.patreon.com/posts/125096213"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Ultimate Video Processing App: Increase FPS of Videos in Batch"></a>
+<a href="https://furkangozukara.com/apps/ultimate-video-processing-app-increase-fps-of-videos-in-batch/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=B9vpgY5p-3o"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Ultimate Video Processing App: Increase FPS of Videos in Batch](https://www.patreon.com/posts/125096213)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [hzwer/Practical-RIFE](https://github.com/hzwer/Practical-RIFE)
+
+RIFE is a fast AI model for frame interpolation, and Practical-RIFE by hzwer is the version made for real videos. It can double or multiply the frame rate of a clip.
+
+SECourses reworked `inference_video.py` in this fork so that its apps can call it. The installers of the Ultimate Video Processing App, the Wan 2.1 app, FramePack and FantasyTalking all download this repository.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=B9vpgY5p-3o"><img src="https://img.youtube.com/vi/B9vpgY5p-3o/maxresdefault.jpg" width="100%" alt="The Complete AI Video Upscaling Guide: 9 Engines, DLSS 5, Chains and Whole Movies in 65 Minutes"></a><br><a href="https://www.youtube.com/watch?v=B9vpgY5p-3o"><b>The Complete AI Video Upscaling Guide: 9 Engines, DLSS 5, Chains and Whole Movies in 65 Minutes</b></a><br><a href="https://furkangozukara.com/videos/turn-small-blurry-videos-into-sharp-4k-on-your-own-gpu-relayvsr-is/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=HwMngohRmHg"><img src="https://img.youtube.com/vi/HwMngohRmHg/maxresdefault.jpg" width="100%" alt="FramePack Full Tutorial: 1-Click to Install on Windows - Up to 120 Second Image-to-Videos with 6GB"></a><br><a href="https://www.youtube.com/watch?v=HwMngohRmHg"><b>FramePack Full Tutorial: 1-Click to Install on Windows - Up to 120 Second Image-to-Videos with 6GB</b></a><br><a href="https://furkangozukara.com/videos/framepack-full-tutorial-1-click-to-install-on-windows-up-to-120/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=ueMrzmbdWBg"><img src="https://img.youtube.com/vi/ueMrzmbdWBg/maxresdefault.jpg" width="100%" alt="Wan 2.1 Gets LoRA Support: The Squish Effect and New Features in Our Local App"></a><br><a href="https://www.youtube.com/watch?v=ueMrzmbdWBg"><b>Wan 2.1 Gets LoRA Support: The Squish Effect and New Features in Our Local App</b></a><br><a href="https://furkangozukara.com/videos/the-famous-ai-squish-effect-on-your-own-pc-wan-2-1-image-to-video/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Ultimate Video Processing App: Increase FPS of Videos in Batch](https://furkangozukara.com/apps/ultimate-video-processing-app-increase-fps-of-videos-in-batch/): Ultimate Video Processing App increases the frame rate (FPS) of your existing videos, including batch processing of many videos; version 1 runs on Windows.
+- [AI Video & Image Upscaling Tutorials: SeedVR2, FlashVSR+, RelayVSR, SUPIR](https://furkangozukara.com/playlists/video-and-image-upscalers/): Upscale blurry, low-resolution videos and photos to sharp 4K with local AI upscalers on your own GPU.
+- [Image and Video Upscaling and Restoration](https://furkangozukara.com/topics/upscaling/): SECourses Upscaler Pro (SeedVR2, FlashVSR+), SUPIR, AuraSR, CodeFormer, ResShift and video frame interpolation, with installers, comparisons and tutorials.
+- [AI Video Generation and Animation Apps](https://furkangozukara.com/topics/ai-video/): Local and cloud AI video: Wan, FramePack, LTX, Ovi, CogVideoX, MiniMax H3, Henge video studio, talking avatars and lip sync, with 1-click installers and tutorials.
+
+## 🧩 Related SECourses apps and posts
+
+- **[SECourses Upscaler Pro: SeedVR2 & FlashVSR+ Video and Image Upscaler](https://www.patreon.com/posts/150202809)**: SECourses Upscaler Pro turns low-resolution videos and images into sharp 1080p, 2K and 4K results with nine AI engines in one standalone app. ([guide](https://furkangozukara.com/apps/secourses-upscaler-pro-seedvr2-flashvsr-video-and-image-upscaler/))
+- **[FramePack 1-Click Installers: Image-to-Video on Just 6 GB VRAM](https://www.patreon.com/posts/126855226)**: FramePack, lllyasviel's image-to-video model, makes 30 FPS videos up to 120 seconds long in an advanced Gradio app with Sage Attention and Teacache support. ([guide](https://furkangozukara.com/apps/framepack-1-click-installers-image-to-video-on-just-6-gb-vram/))
+- **[Wan 2.1 Gradio App: 1-Click Install, 4 GB VRAM, T2V, I2V & V2V](https://www.patreon.com/posts/123105403)**: Wan 2.1 Gradio app for text to video, image to video and video to video that runs with as low as 4 GB VRAM and batch processes whole folders. ([guide](https://furkangozukara.com/apps/wan-2-1-gradio-app-1-click-install-4-gb-vram-t2v-i2v-v2v/))
+
+## ❓ Questions and answers
+
+**How do I increase the FPS of many videos at once?**
+
+The [Ultimate Video Processing App](https://www.patreon.com/posts/125096213) runs RIFE on single videos or on a whole folder. Its installer is for Windows.
+
+**Which app should I use for upscaling and FPS together?**
+
+[SECourses Upscaler Pro](https://www.patreon.com/posts/150202809) has RIFE frame interpolation next to its video upscalers and also runs on cloud GPUs.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # Practical-RIFE 
 **[V4.0 Anime Demo Video](https://www.bilibili.com/video/BV1J3411t7qT?p=1&share_medium=iphone&share_plat=ios&share_session_id=7AE3DA72-D05C-43A0-9838-E2A80885BD4E&share_source=QQ&share_tag=s_i&timestamp=1639643780&unique_k=rjqO0EK)** | **[迭代经验](https://zhuanlan.zhihu.com/p/721430631)** | **[迭代QA](https://github.com/hzwer/Practical-RIFE/issues/124)** | **[Colab](https://colab.research.google.com/drive/1BZmGSq15O4ZU5vPfzkv7jFNYahTm6qwT?usp=sharing)**
 
